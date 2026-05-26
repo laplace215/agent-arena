@@ -1,0 +1,5 @@
+{"id": "D001", "category": "calc", "question": "What is 2 + 2?", "ground_truth": "4", "expected_steps": "1", "required_tools": ["calculator_tool"], "scoring": "contains"}
+{"id": "D002", "category": "calc", "question": "Compute sqrt(144).", "ground_truth": "12", "expected_steps": "1", "required_tools": ["calculator_tool"], "scoring": "contains"}
+{"id": "D003", "category": "factual", "question": "What is the capital of France?", "ground_truth": "Paris", "expected_steps": "1", "required_tools": [], "scoring": "contains"}
+{"id": "D004", "category": "file", "question": "Write the string 'hello' to a file named hello.txt, then read it back and return its contents.", "ground_truth": "hello", "expected_steps": "2-4", "required_tools": ["file_io_tool"], "scoring": "contains"}
+{"id": "D005", "category": "calc", "question": "What is 7 factorial?", "ground_truth": "5040", "expected_steps": "1", "required_tools": ["calculator_tool"], "scoring": "contains"}

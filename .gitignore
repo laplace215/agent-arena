@@ -1,0 +1,17 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.sqlite
+*.db
+*.parquet
+data/sandbox/
+data/*.jsonl
+data/*.log
+data/*.pid
+figures/*.png
+figures/*.svg
+logs/
