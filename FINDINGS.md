@@ -209,7 +209,7 @@ not just per-run retry at the sweep level.
 - **vllm config**: `--tensor-parallel-size 1 --dtype float16 --max-model-len 8192 --tokenizer-mode mistral --enable-auto-tool-choice --tool-call-parser mistral` on a single L20 (other 3 GPUs unused / shared).
 - **vllm 0.6.6 mistral tool parser bug**: emits `JSONDecodeError: Extra data` on multi-tool sequences (model outputs concatenated JSON that doesn't parse). vllm returns 500 → langchain raises `InternalServerError` → run_one catches → `completed=False`. This shows up as the 48 `InternalServerError` lines in the sweep summary.
 - **NO_PROXY for localhost**: when the SSH reverse-tunnel routes outbound traffic through Clash on 127.0.0.1:12345, calls to local vllm at 127.0.0.1:8000 also go through Clash → 502. Setting `NO_PROXY=127.0.0.1,localhost` for the sweep environment fixed this.
-- **`completed` vs `success`**: see [DAY7_LOG.md](DAY7_LOG.md). Failure-mode breakdown above uses both columns.
+- **`completed` vs `success`**: see [docs/DAY7_LOG.md](docs/DAY7_LOG.md). Failure-mode breakdown above uses both columns.
 - **Cost numbers are approximate**: the dashboard's price model uses gpt-4o-mini rates ($0.15/M in, $0.60/M out) hard-coded; the actual sweep ran on gpt-5.4-mini via the proxy. Token *ratios* between architectures are accurate.
 
 ---

@@ -11,9 +11,8 @@ cross-run comparison.
 > right choice for which task class at which cost. Agent Arena
 > answers that question.
 
-See [PROJECT.md](PROJECT.md) for the full PRD; the design and trade-offs
-behind each day's work live in [DAY1_LOG.md](DAY1_LOG.md) …
-[DAY9_LOG.md](DAY9_LOG.md).
+See [PROJECT.md](PROJECT.md) for the full PRD; per-day design notes
+and trade-offs live in [docs/](docs/) (`DAY1_LOG.md` … `DAY10_LOG.md`).
 
 ## At a glance
 
